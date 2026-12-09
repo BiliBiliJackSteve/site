@@ -216,9 +216,13 @@
                     {
                       "tabId": "tab-1796822793617-gvuerh9",
                       "conversationId": "conv-1796822796768-j4e3mhjeo"
+                    },
+                    {
+                      "tabId": "tab-1796825111105-znpqa5s",
+                      "conversationId": "conv-1796825137649-l26m3fphy"
                     }
                   ],
-                  "activeTabId": "tab-1796822793617-gvuerh9"
+                  "activeTabId": "tab-1796825111105-znpqa5s"
                 }
               },
               "icon": "bot",
@@ -244,7 +248,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "13a32f455b8c1020",
+  "active": "45bf9f9b9149b116",
   "lastOpenFiles": [
     "content/理工/数学/高数证明题方法论.md",
     "content/理工/数学/数学证明阅读方法论.md",
@@ -254,8 +258,8 @@
     "content/理工/考研知识.md",
     "content/理工/理工 MOC.md",
     "content/理工/数学/高等数学笔记-求极限.md",
-    "content/理工/数学/错题本_assets/1-3_图1-26.png",
-    "content/理工/数学/错题本_assets/2-5_图2-14.png",
+    "content/附件/1-3_图1-26.png",
+    "content/附件/2-5_图2-14.png",
     "content/理工/数学/错题.md",
     "content/理工/数学/错题本_assets",
     "content/理工/电路/邱关源电路笔记02-电源变换与节点电压.md",
