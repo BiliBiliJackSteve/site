@@ -1,6 +1,6 @@
 ---
 tags:
-  - 语言
+  - 爱好/歌词
 ---
 # Songs
 
@@ -24,3 +24,4 @@ tags:
 
 ## 英语
 - [[her]] — JVKE
+- [[Never Gonna Give You Up]] — Rick Astley

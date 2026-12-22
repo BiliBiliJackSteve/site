@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "33b3b43c9ec751d4",
+        "id": "28bb95ca519a4910",
         "type": "tabs",
         "children": [
           {
-            "id": "419af46a65a1ee7b",
+            "id": "dcbf4ed9b3564644",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/理工/数学/数学证明阅读方法论.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "数学证明阅读方法论"
-            }
-          },
-          {
-            "id": "13a32f455b8c1020",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/理工/数学/数学证明阅读方法论.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "数学证明阅读方法论"
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,19 +191,43 @@
                       "conversationId": "conv-1796820327097-ovalfhzmm"
                     },
                     {
-                      "tabId": "tab-1796820815300-hqqoh6v",
-                      "conversationId": "conv-1796822525070-tygyooy7s"
+                      "tabId": "tab-1797242366560-2t21hey",
+                      "conversationId": "conv-1797242399009-nfp161pug"
                     },
                     {
-                      "tabId": "tab-1796822793617-gvuerh9",
-                      "conversationId": "conv-1796822796768-j4e3mhjeo"
+                      "tabId": "tab-1797242421218-w25ade5",
+                      "conversationId": "conv-1797242424761-m60vzkgol"
                     },
                     {
-                      "tabId": "tab-1796825111105-znpqa5s",
-                      "conversationId": "conv-1796825137649-l26m3fphy"
+                      "tabId": "tab-1797423105066-hcfz2x7",
+                      "conversationId": "conv-1797423252369-xxk8fu00z"
+                    },
+                    {
+                      "tabId": "tab-1797898619390-faqmm1x",
+                      "conversationId": "conv-1797899050383-zrs5gnkms"
+                    },
+                    {
+                      "tabId": "tab-1797899014584-rdur1a5",
+                      "conversationId": "conv-1797899020480-jj0cgoen0"
+                    },
+                    {
+                      "tabId": "tab-1797899344879-z7dss3y",
+                      "conversationId": "conv-1797899363698-7r7sf9ddv"
+                    },
+                    {
+                      "tabId": "tab-1797948634886-a84t4th",
+                      "conversationId": "conv-1797948689496-dywr6rmfr"
                     }
                   ],
-                  "activeTabId": "tab-1796825111105-znpqa5s"
+                  "activeTabId": "tab-1797948634886-a84t4th",
+                  "expandedTitleTabIds": [
+                    "tab-1797423105066-hcfz2x7",
+                    "tab-1797898619390-faqmm1x",
+                    "tab-1797242366560-2t21hey",
+                    "tab-1797899014584-rdur1a5",
+                    "tab-1797899344879-z7dss3y",
+                    "tab-1797948634886-a84t4th"
+                  ]
                 }
               },
               "icon": "bot",
@@ -248,13 +253,28 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "45bf9f9b9149b116",
+  "active": "dcbf4ed9b3564644",
   "lastOpenFiles": [
+    "content/爱好/调酒.md",
+    "content/爱好/爱好 MOC.md",
+    "content/爱好",
+    "未命名 2.md",
+    "content/理工/数学/第一类换元法（凑微分）的巧手库.md",
     "content/理工/数学/高数证明题方法论.md",
+    "未命名.md",
     "content/理工/数学/数学证明阅读方法论.md",
-    "content/理工/数学/排列与逆序数.md",
+    "未命名.canvas",
+    "content/理工/电路/ESP32 电子秤硬件设计.md",
+    "content/理工/电路/邱关源电路笔记02-电源变换与节点电压.md",
+    "content/理工/电路/邱关源电路笔记03-参考方向.md",
+    "关于硬件.docx",
+    "content/附件/电子秤原理图.png",
+    "content/爱好/how_to_collect_songs.md",
+    "content/爱好/歌词/英语/Never Gonna Give You Up.md",
+    "content/爱好/songs.md",
     "content/理工/数学/错题本.md",
-    "content/语言/学科/英语/单词.md",
+    "content/理工/数学/排列与逆序数.md",
+    "content/语言/英语/单词.md",
     "content/理工/考研知识.md",
     "content/理工/理工 MOC.md",
     "content/理工/数学/高等数学笔记-求极限.md",
@@ -262,7 +282,6 @@
     "content/附件/2-5_图2-14.png",
     "content/理工/数学/错题.md",
     "content/理工/数学/错题本_assets",
-    "content/理工/电路/邱关源电路笔记02-电源变换与节点电压.md",
     "content/理工/电路/邱关源电路笔记01-电路守恒与电路等效.md",
     "content/理工/电路/电路学习路线图.md",
     "content/语言/学科/英语/单词表（合并）.md",
@@ -270,24 +289,12 @@
     "未命名 1.base",
     "未命名 3.base",
     "未命名 2.base",
-    "未命名.md",
     "README.md",
     "主页.md",
-    "content/语言/学科/英语/The Art Of Danqing.md",
-    "content/编程/C++/C++ vector.md",
-    "content/编程/C++/C++ 栈、堆与动态数组.md",
-    "content/编程/C++/C++ cin 输入流.md",
-    "content/编程/C++/C++ 高精度乘法（洛谷 P1303）.md",
-    "content/编程/C++/C++ 指针交换两个变量（swap）.md",
-    "content/语言/非学科/songs.md",
-    "content/语言/非学科/歌词/日语/DAYBREAK FRONTLINE.md",
-    "content/语言/非学科/歌词/日语/アスノヨゾラ哨戒班.md",
+    "content/语言/英语/The Art Of Danqing.md",
     "content/附件/splash1.png",
-    "content/编程/C++/C++ 新式 for 循环（range-based for）.md",
-    "content/语言/非学科/歌词/英语",
-    "content/语言/非学科/歌词/日语",
-    "content/语言/非学科/歌词",
-    "content/语言/非学科",
-    "content/语言/学科/英语"
+    "content/爱好/歌词/英语",
+    "content/爱好/歌词/日语",
+    "content/爱好/歌词"
   ]
 }

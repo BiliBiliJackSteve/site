@@ -1,6 +1,6 @@
 ---
 tags:
-  - 语言/日语
+  - 爱好/歌词/日语
 ---
 ## DAYBREAK FRONTLINE
 [Verse 1]  
